@@ -9,23 +9,6 @@ AIDA is an open-source chatbot that gives **written corrective feedback on secon
 
 ## How it works
 
-```
-Learner text ──► LLM Node 1: error detection (six target types, JSON)
-                        │
-                        ▼
-              one erroneous sentence at a time
-                        │
-   ┌────────────► show DA prompt (level 1 → 4)
-   │                    │
-   │              learner revision
-   │                    │
-   │            LLM Node 2: revision gate
-   │             ACCEPT │        │ REJECT
-   │                    ▼        └───────► escalate one DA level ──┐
-   │      re-analyze sentence; next error / next sentence          │
-   └───────────────────────────────────────────────────────────────┘
-```
-
 | Component | Where in `aida.py` | Role |
 |---|---|---|
 | Error detection (LLM Node 1) | `build_error_correction_dataset`, `reanalyze_sentence_errors` | Finds target errors and returns type, span, character offsets and an explanation |
@@ -77,7 +60,7 @@ logs/                   # created at runtime; per-session chat logs (git-ignored
 Requirements: Python 3.10 or later and an [Anthropic API key](https://console.anthropic.com/).
 
 ```bash
-git clone https://github.com/<org>/AIDA.git
+git clone https://github.com/clap-purdue/AIDA.git
 cd AIDA
 python -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
@@ -213,17 +196,4 @@ The evaluation sentences are learner sentences from EFCAMDAT (Geertzen et al., 2
 
 ---
 
-## Citation
 
-```bibtex
-@inproceedings{aida2026,
-  title     = {Designing {AI}-assisted Dynamic Assessment ({AIDA}) Chatbot for {L2} Writing},
-  author    = {<authors>},
-  booktitle = {<venue>},
-  year      = {2026}
-}
-```
-
-## License
-
-<license>
