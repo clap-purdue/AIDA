@@ -3,7 +3,6 @@
 AIDA is an open-source chatbot that gives **written corrective feedback on second-language (L2) English writing** using the principles of **Dynamic Assessment (DA)**. It does not correct errors for the learner. For each error it first gives the least explicit prompt that might lead to self-correction. The prompts become more explicit only when a revision is still wrong.
 
 - **Paper:** *Designing AI-assisted Dynamic Assessment (AIDA) Chatbot for L2 Writing* (under review)
-- **Demo video:** _to be added_
 
 ---
 
@@ -13,8 +12,8 @@ AIDA is an open-source chatbot that gives **written corrective feedback on secon
 |---|---|---|
 | Error detection (LLM Node 1) | `build_error_correction_dataset`, `reanalyze_sentence_errors` | Finds target errors and returns type, span, character offsets and an explanation |
 | Revision gate (LLM Node 2) | `eval_correction_step` | Decides ACCEPT (target error fixed) or REJECT (escalate) |
-| Mediation scale | `HINTS_BY_TYPE` | Four fixed, hand-written prompts for each error type (DA1 orient → DA4 explicit rule) |
-| Orchestration | `build_graph` (LangGraph) | Deterministic routing: `analyze → show`, `attempt → show` |
+| Mediation scale | `HINTS_BY_TYPE` | Four fixed, hand-written prompts for each error type (DA1 orient -> DA4 explicit rule) |
+| Orchestration | `build_graph` (LangGraph) | Deterministic routing: `analyze -> show`, `attempt -> show` |
 | Interface | `page_text_input`, `page_chatbot` (Streamlit) | Text entry screen and chat screen |
 
 ### Target error types
@@ -28,7 +27,7 @@ AIDA is an open-source chatbot that gives **written corrective feedback on secon
 | Plural | missing or wrong plural noun form |
 | Subject-Verb Agreement | subject and verb disagree in number |
 
-The categories were selected from error frequencies in the EF-Cambridge Open Language Database (EFCAMDAT); see Section 2.1 of the paper.
+The categories were selected from error frequencies in the EF-Cambridge Open Language Database (EFCAMDAT).
 
 ### Mediation levels
 
@@ -44,13 +43,15 @@ The categories were selected from error frequencies in the EF-Cambridge Open Lan
 ## Repository layout
 
 ```
-aida.py                 # the chatbot (Streamlit + LangGraph + Anthropic API)
+aida.py                 # the chatbot (Streamlit + LangGraph + Anthropic API).
+eval1.py / eval1.jsonl  # Sec. 3.1  error-detection evaluation.
+eval2.py / eval2.jsonl  # Sec. 3.2  revision-gate evaluation.
+eval3.py                # Sec. 3.3  simulated-learner evaluation (uses eval2.jsonl texts).
+results/                # outputs reported in the paper (CSV, JSONL, LaTeX tables).
+logs/                   # created at runtime; per-session chat logs.
+data/                   # includes scripts used in generating the eval dataset from the EFCAMDAT corpus.
+tests/                  # offline tests to test the chatbot.
 requirements.txt
-eval1.py / eval1.jsonl  # Sec. 3.1  error-detection evaluation
-eval2.py / eval2.jsonl  # Sec. 3.2  revision-gate evaluation
-eval3.py                # Sec. 3.3  simulated-learner evaluation (uses eval2.jsonl texts)
-results/                # outputs reported in the paper (CSV, JSONL, LaTeX tables)
-logs/                   # created at runtime; per-session chat logs (git-ignored)
 ```
 
 ---
@@ -74,8 +75,6 @@ ANTHROPIC_API_KEY=sk-ant-...
 # optional
 AIDA_LOG_DIR=logs
 ```
-
-Do not commit `.env`. Add it to `.gitignore` together with `logs/`.
 
 ---
 
@@ -126,7 +125,7 @@ These files contain learner writing and possibly names, and are stored **unencry
 1. Add the four prompts to `HINTS_BY_TYPE` in `aida.py`. DA1 and DA2 can reuse `SHARED_DA1` and `SHARED_DA2`. Only DA2 may contain the `{span}` placeholder; keep every other prompt free of `{` and `}`, because each prompt is passed through `str.format(span=...)`.
 2. Add the type's name and a one-line definition to the list that builds `ERROR_TYPE_DEFINITIONS`, using **exactly** the same name as the key in `HINTS_BY_TYPE`.
 
-The detection and gate prompts are generated from these two structures, so no other code needs to change. Error types that the model returns but that are not in `HINTS_BY_TYPE` currently fall back to the Article Usage prompts.
+The detection and gate prompts are generated from these two structures, so no other code needs to change.
 
 ---
 
@@ -163,7 +162,7 @@ Gold format, one JSON object per line:
 {"text": "...", "error_type": "Plural", "span": "cat", "fix": "cats", "partial": "a revision that leaves the error in place"}
 ```
 
-From each item the script builds four cases: the full corrected sentence and the corrected span alone (both should be ACCEPTed), and the original sentence and the partial revision (both should be REJECTed). REJECT is the positive class.
+From each item the script builds four cases. The full corrected sentence and the corrected span alone (both should be ACCEPTed), and the original sentence and the partial revision (both should be REJECTed). REJECT is the positive class.
 
 Outputs: `revision_scores.csv`, `revision_cases.csv` (one row per case with the gate's decision), `revision_table.tex`.
 
@@ -183,17 +182,9 @@ This evaluation checks the system's control flow. It does not measure learning.
 
 ### Data
 
-The evaluation sentences are learner sentences from EFCAMDAT (Geertzen et al., 2013). EFCAMDAT is distributed under its own terms of use; check them before redistributing `eval1.jsonl` and `eval2.jsonl`, and request the corpus from the EF Research Lab at the University of Cambridge if you need more data.
+The evaluation sentences are learner sentences from EFCAMDAT (Geertzen et al., 2013). EFCAMDAT is distributed under its own terms of use. You can request the corpus from the EF Research Lab at the University of Cambridge if you need more data.
 
 ---
 
-## Limitations
-
-- Detection and revision judgments come from a general-purpose LLM with zero-shot prompts; they can be wrong.
-- The gate returns only ACCEPT or REJECT, so partial progress is not recognized.
-- The mediation prompts are fixed, English-only and do not adapt to a learner's history.
-- Only six error types are covered; word choice, word order and discourse errors are not.
-
----
 
 
