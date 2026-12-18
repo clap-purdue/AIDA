@@ -1,0 +1,7 @@
+sentence_index,sentence,error_type,erroneous_part,explanation,start,end
+0,I sees beautiful bird in park yesterday.,Subject-Verb Agreement,sees,"The subject 'I' is first person singular and requires the base form 'see', not 'sees' (which is third person singular). Correct form: 'I see'",2,6
+0,I sees beautiful bird in park yesterday.,Article Usage,bird,The indefinite article 'a' is missing before 'bird'. Correct form: 'a beautiful bird',17,21
+0,I sees beautiful bird in park yesterday.,Article Usage,park,The definite article 'the' is missing before 'park'. Correct form: 'in the park',25,29
+1,Bird were sitting on tree and eating worm.,Subject-Verb Agreement,were,"The subject 'Bird' is singular and requires 'was', not 'were' (which is plural). Correct form: 'Bird was'",5,9
+1,Bird were sitting on tree and eating worm.,Article Usage,tree,The definite article 'the' is missing before 'tree'. Correct form: 'on the tree',21,25
+1,Bird were sitting on tree and eating worm.,Plural,worm,The noun 'worm' should be plural 'worms' because the bird is eating multiple worms. Correct form: 'eating worms',37,41

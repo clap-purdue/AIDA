@@ -1,0 +1,69 @@
+run,text,n_gold,n_pred,gold,pred,detector_ok
+1,Strike gets to take two more shots and add all the points together.,1,1,Subject-Verb Agreement:add,Article Usage:take two more shots,True
+1,"On Saturday at 11:30 I goes swimming, at 12:30 I eats Lunch, at 4:00 I reads emails, at 6:00 I eats dinner and at 10:00 I watchs TV.",5,4,Subject-Verb Agreement:goes; Subject-Verb Agreement:eats; Subject-Verb Agreement:reads; Subject-Verb Agreement:eats; Subject-Verb Agreement:watchs,Subject-Verb Agreement:goes; Subject-Verb Agreement:eats; Subject-Verb Agreement:eats; Subject-Verb Agreement:watchs,True
+1,It will begin on Friday and ends on Sunday.,1,1,Verb Tense:ends,Verb Tense:will begin on Friday and ends,True
+1,"In Sao Caetano do Sul, Brazil summer begin November.",2,2,Subject-Verb Agreement:begin; Preposition:begin November,Subject-Verb Agreement:begin; Preposition:begin November,True
+1,"Today in Santa Monica it's going to rain all every afternoon, it's very wet then I've going to the museum and after a restaurant, in here there are grest restaurants.",1,4,Verb Tense:I've,Verb Tense:I've going; Preposition:after a restaurant; Preposition:in here; Spelling:grest,True
+1,It's important to notice that already exist 6 competitive products to the group 1 what can be a con if compared to the group 2 that have just 1 long term and 2 recent competitive products.,1,3,Subject-Verb Agreement:have,Subject-Verb Agreement:already exist; Preposition:to the group; Article Usage:1 long term,True
+1,"its estimated that in 2025 the group 2 will reach the mark of 244 billion of purchasing power, what represent a positive diference of 70 billion in relation to group 1.",1,3,Subject-Verb Agreement:represent,Article Usage:its estimated; Subject-Verb Agreement:what represent; Spelling:diference,True
+1,Because of the great weather i going to go on the beautiful beach.,1,3,Verb Tense:i going,Spelling:i; Verb Tense:i going; Preposition:on,True
+1,My sister have a smile beautifull .,1,3,Subject-Verb Agreement:have,Subject-Verb Agreement:have; Article Usage:a smile beautifull; Spelling:beautifull,True
+1,I 'm decorates my living room.,1,1,Subject-Verb Agreement:'m decorates,Verb Tense:'m decorates,True
+1,The player with the most points is winner.,1,1,Article Usage:is winner,Article Usage:is winner,True
+1,"Garlic and Echinacea tea: drink it when have infection ,it is simple but excellent antibiotic.",1,3,Article Usage:but excellent,"Preposition:drink it when have infection; Verb Tense:when have infection; Article Usage:infection ,it is simple but excellent antibiotic",True
+1,"Hot mixture of vinegar,olive oil and eucalyptus: place it on aches and pains ,it is fast and effective way to relieve aches and pains.",1,3,Article Usage:is fast,"Spelling:vinegar,olive; Preposition:on aches and pains; Article Usage:fast and effective way",True
+1,"First, John asked Isabella not to marry him and giving a chance to prove himself to have ability to make the happy life for her.",2,3,Article Usage:have ability; Article Usage:the,Verb Tense:and giving; Article Usage:to have ability; Article Usage:make the happy life,True
+1,"Sometimes I think my job is really interesting, I always talk on phone and write emails, sometimes go to a business trip .",3,3,Article Usage:on phone; Preposition:to; Plural:trip,Preposition:talk on phone; Article Usage:on phone; Preposition:go to a business trip,True
+1,don't play in the very wind day!,1,2,Article Usage:the,Article Usage:the very wind day; Spelling:wind,True
+1,I'm receptionnist in a hotel.,2,2,Article Usage:I'm receptionnist; Spelling:receptionnist,Spelling:receptionnist; Article Usage:receptionnist in,True
+1,"Men should wear white shirt, suit and tie, also asked to wear leather shoes, not allowed wear casual wear, and gym shoes, boots.",1,2,Article Usage:wear white,Article Usage:white shirt; Preposition:not allowed wear,True
+1,"Women should wear suit medium size dress , make -up , earrings WCare not allowed not allowed wear , and earrings no drop , no big circle , and also not allowed casual wear, scarf cap and boots .",2,4,Article Usage:wear suit; Plural:circle,"Article Usage:wear suit medium size dress; Spelling:WCare; Verb Tense:not allowed not allowed wear; Article Usage:casual wear, scarf cap and boots",True
+1,Dear Sir I've looked for your recruitment information on web.,2,1,Preposition:for; Article Usage:on web,Article Usage:on web,True
+1,You always wear hat in summer.,1,1,Article Usage:wear hat,Article Usage:wear hat,True
+1,"Hello, I think you should buy red hat.",1,1,Article Usage:buy red,Article Usage:red hat,True
+1,I usually am in contact with guest .,1,2,Plural:guest,Verb Tense:am; Article Usage:guest,True
+1,I never go in business trip .,1,2,Plural:trip,Preposition:in; Article Usage:business trip,True
+1,"Hi, can you buy me a bag of rice and a bag of bean and some potatoes?",1,1,Plural:bean,Plural:a bag of bean,True
+1,"I want to cook a Brazilian food for us: rice, bean , steak and french fries.",1,3,Plural:bean,Article Usage:a Brazilian food; Plural:bean; Spelling:french,True
+1,"I'm musician, I love my job because I often go on business trip and I always know different people and places.",1,2,Plural:trip,Article Usage:I'm musician; Plural:business trip,True
+1,"Age: 37 Birthday: 28/07 Like doing: running, listening to music, study English, surfing the internet , play percussion, watch movie , eating out Lives in: Sao Paulo, Brazil Favorite Season: Summer Animal: Cat Time: Morning Day: every Number: 13",1,3,Plural:movie,"Verb Tense:study English, surfing the internet , play percussion, watch movie; Article Usage:watch movie; Plural:watch movie",True
+1,"I have a grandmother and a grandfather, they lives in So Paulo.",1,3,Subject-Verb Agreement:lives,Subject-Verb Agreement:they lives; Article Usage:in So Paulo; Spelling:So Paulo,True
+1,"We wear pants, sweater and gloves.",1,1,Plural:sweater,Plural:sweater,True
+1,"Try to save some money to go to restaurants or to dinner with your friends , but keep in mind that it must be a exception not a rule.",1,1,Plural:dinner,Article Usage:a exception,True
+1,"My favorite season it's the summer and spring, because it's hot and sunny.",1,1,Plural:season,Subject-Verb Agreement:My favorite season it's,True
+1,I like wear short and t-short .,1,3,Plural:short,Verb Tense:like wear; Article Usage:short; Spelling:t-short,True
+1,give a frisbee at each player.,1,2,Preposition:at,Verb Tense:give; Preposition:at,True
+1,Interesteds : To send C.V. for our office.,2,2,Spelling:Interesteds; Preposition:for,Spelling:Interesteds; Article Usage:To send C.V.,True
+1,but I couldn't leave of answer to you.,1,2,Preposition:to,Preposition:leave of answer; Article Usage:of answer,True
+1,"last year, I have benn in Argentina for cross the Andes mountains on bicycles.",4,4,Verb Tense:have; Spelling:benn; Preposition:in; Preposition:for,Article Usage:last year; Verb Tense:have benn; Spelling:benn; Preposition:for cross,True
+1,"During seven days, I stayed on the road, pedalling like mad against the cold and wind.",1,1,Preposition:During,Preposition:During seven days,True
+1,beatiful lakes and mountains covered of snow.,2,3,Spelling:beatiful; Preposition:of,Spelling:beatiful; Article Usage:beatiful lakes; Preposition:covered of snow,True
+1,I'm going to go a Rock Festival next weekend.,1,1,Preposition:go a,Article Usage:go a Rock Festival,True
+1,Now I have worked six years after gratuated and lead a team of six people.,2,4,Preposition:worked six; Spelling:gratuated,Verb Tense:have worked; Preposition:after; Spelling:gratuated; Verb Tense:lead,True
+1,I like swimming on Saturday in the club .,1,1,Preposition:in,Preposition:on Saturday,True
+1,"I love watch sports, or I like playing football or playing ice hockey.",1,1,Verb Tense:love watch,Verb Tense:love watch,True
+1,"I believe that play the drums, it's too relaxing.",1,2,Verb Tense:that play,Verb Tense:play; Article Usage:play the drums,True
+1,On Saturday I get up at 9 o'clock of morning.,1,2,Preposition:of,Verb Tense:get; Preposition:of morning,True
+1,"Honey and ginger: it is natual food and good for sore throats ,no side-effects, take a aspoonful anytime when you need.",2,3,Spelling:natual; Spelling:aspoonful,Spelling:natual; Article Usage:a aspoonful; Spelling:aspoonful,True
+1,"Then, He studied hard to finsh his marster degree.",1,3,Spelling:marster,Article Usage:He; Spelling:finsh; Spelling:marster,True
+1,My boyfriend is forty-two an my childs four and six.,1,2,Plural:childs,Article Usage:an; Plural:childs,True
+1,instructions for frisbe bowling mark an area of abou 8 metersxm meters as&quot; bowlin alley&quot;.,4,5,Spelling:frisbe; Spelling:abou; Spelling:metersxm; Spelling:bowlin,Article Usage:instructions; Spelling:frisbe; Spelling:abou; Spelling:metersxm; Spelling:bowlin,True
+1,Job Advertsment The Global corporation to hire sales manager.,1,4,Spelling:Advertsment,Spelling:Advertsment; Article Usage:The Global corporation to hire; Preposition:to hire; Verb Tense:to hire,True
+1,I had an interesting experince too.,1,1,Spelling:experince,Spelling:experince,True
+1,The views were awsome !,1,1,Spelling:awsome,Spelling:awsome,True
+1,I wil tell more when I found to you.,1,3,Spelling:wil,Spelling:wil; Verb Tense:found; Preposition:to,True
+1,I work at Landerneau in France ( Britanny ).,1,2,Spelling:Britanny,Spelling:Britanny; Article Usage:Britanny,True
+1,I often help people for exemple to book their flight.,1,2,Spelling:exemple,Preposition:for exemple to; Spelling:exemple,True
+1,Also I worked as a salesman at pressent .,2,2,Verb Tense:worked; Spelling:pressent,Article Usage:Also I; Spelling:pressent,True
+1,"Hi Dillon, I wold like going scuba diving, because it's too exciting, but we can go surfing.",1,3,Spelling:wold,Spelling:wold; Verb Tense:like going; Preposition:because,True
+1,"also , there are thirty pens, fifteen pencils, twelve desks, fourteen chairs, sixteen headphones e one table.",1,2,Spelling:e,Article Usage:e one table; Spelling:e,True
+1,When finished work to home I feel tired.,1,2,Verb Tense:finished,Verb Tense:finished; Preposition:work to home,True
+1,Youve written that you like animals.,1,1,Verb Tense:Youve,Spelling:Youve,True
+1,"They offers $50,000 salary, full accident insurance and 1 month holiday in a year.",1,2,Subject-Verb Agreement:offers,Subject-Verb Agreement:offers; Article Usage:1 month,True
+1,I've graduated from xxxx university and in college learning market sales.,1,3,Verb Tense:learning,Preposition:and in college learning; Verb Tense:learning; Article Usage:market sales,True
+1,"Today, I did the laundry and vacuum .",1,1,Verb Tense:vacuum,Verb Tense:vacuum,True
+1,"Monkeys like when you give him bananas and fruits from trees, for eating .",1,2,Verb Tense:for eating,Subject-Verb Agreement:him; Preposition:for eating,True
+1,I immediately called to the police but they don't arrested him.,1,2,Verb Tense:arrested,Preposition:called to; Verb Tense:don't arrested,True
+1,She like both ice-cream and chocolate.,1,1,Subject-Verb Agreement:like,Subject-Verb Agreement:like,True
+1,"When I arrived there, I saw that someone forced the lock of the door.",1,1,Verb Tense:someone forced,Verb Tense:forced,True
+1,Don't yelling and don't let your children to run or to scream in the streets.,1,3,Verb Tense:yelling,Verb Tense:Don't yelling; Preposition:let your children to run; Preposition:to scream,True

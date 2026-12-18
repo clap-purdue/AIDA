@@ -1,0 +1,21 @@
+\begin{table}[htb]
+    \centering
+    \small
+    \begin{tabular}{lccccc}
+    \hline
+    \textbf{Target} & \textbf{n} & \textbf{Acc.} & \textbf{P$_{\textsc{rej}}$} & \textbf{R$_{\textsc{rej}}$} & \textbf{R$_{\textsc{acc}}$} \\
+    \hline
+    Spelling & 75 & 98.7 & 97.1 & 100.0 & 97.6 \\
+    Article Usage & 45 & 93.3 & 90.0 & 94.7 & 92.3 \\
+    Preposition & 50 & 92.0 & 84.6 & 100.0 & 85.7 \\
+    Verb Tense & 47 & 87.2 & 73.9 & 100.0 & 80.0 \\
+    Plural & 41 & 80.5 & 65.2 & 100.0 & 69.2 \\
+    Subject--verb agr. & 48 & 95.8 & 90.9 & 100.0 & 92.9 \\
+    \hline
+    All types & 306 & 92.2 & 84.5 & 99.2 & 87.2 \\
+    Always REJECT & 306 & 41.2 & 41.2 & 100.0 & 0.0 \\
+    \hline
+    \end{tabular}
+    \caption{Revision gate (LLM Node 2) on resolved and unresolved revisions built from 90 EFCAMDAT edits. P/R$_{\textsc{rej}}$: precision and recall of REJECT (escalate); R$_{\textsc{acc}}$: share of correct revisions accepted.}
+    \label{tab:revision}
+\end{table}

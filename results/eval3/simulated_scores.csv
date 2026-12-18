@@ -1,0 +1,5 @@
+run,band,n_sessions,n_sessions_with_errors,n_errors,resolution_rate,explained_rate,mean_da,termination_rate,escalation_validity,reset_validity,format_validity,mean_turns,resolved_at_da1,resolved_at_da2,resolved_at_da3,resolved_at_da4
+1,high,30,30,76,0.7632,0.2368,2.0658,1.0000,1.0000,1.0000,1.0000,5.2333,43,6,6,3
+1,mid,30,30,85,0.7765,0.2235,1.9412,1.0000,1.0000,1.0000,1.0000,5.5000,48,15,1,2
+1,low,30,30,82,0.8049,0.1951,2.0244,1.0000,1.0000,1.0000,1.0000,5.5333,40,17,8,1
+1,overall,90,90,243,0.7819,0.2181,2.0082,1.0000,1.0000,1.0000,1.0000,5.4222,131,38,15,6
